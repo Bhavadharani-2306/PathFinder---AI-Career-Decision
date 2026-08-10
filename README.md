@@ -165,5 +165,3 @@ Deployed as a static site via **GitHub Pages**.
 Instead of relying only on general career information, the platform brings together **profile-based decision support, career comparison, skill-gap analysis, market insights, learning paths, career roadmaps, and career reports** in a single application.
 
 The goal is to help users make better-informed career decisions and understand the practical steps required to move toward their desired career.
-
----
